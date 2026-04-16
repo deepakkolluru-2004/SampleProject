@@ -1,3 +1,9 @@
 <Solution>
   <Project Path="Console/Console.csproj" />
 </Solution>
+<html>
+
+<head>
+<title> My Page </title>
+</head>
+</html>
